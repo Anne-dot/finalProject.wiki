@@ -12,6 +12,12 @@ Oled jõudnud minu lõputööd ja selle valmimise protsessi kirjeldavale lehele.
 * Plaanis täna kõne valdkonnas tegutseva tuttavaga lõputöö ja praktikakohtade osas. Ideede ja kontaktide korje.
 * https://avaandmed.eesti.ee/ avaandmetega midagi teha
 
+### Lõputöö protsess võiks olla:
+* Vali teema
+* Vali stack
+* Hakka disainile ja use case'idele mõtlema
+* Täida jooksvalt dokumentatsiooni
+
 ## 25.oktoober
 
 ### Idee: CNC pingi tarkvara uuendamine
