@@ -9,6 +9,7 @@ Oled jõudnud minu lõputööd ja selle valmimise protsessi kirjeldavale lehele.
 * Ülesanne: juhendamise osas omanikuga, automaatikuga suhelda ja protsessi siin dokumenteerida.
 
 ### Alternatiivsete ideedega edasi minemine
+* Plaanis täna kõne valdkonnas tegutseva tuttavaga lõputöö ja praktikakohtade osas. Ideede ja kontaktide korje.
 
 ## 25.oktoober
 
