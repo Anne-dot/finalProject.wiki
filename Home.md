@@ -2,6 +2,14 @@ Oled jõudnud minu lõputööd ja selle valmimise protsessi kirjeldavale lehele.
 
 # Tere tulemast!
 
+## 15.november
+
+### Idee: CNC pingi tarkvara uuendamine
+* Omanikul muud projektid pooleli. Ei tea, millal selleni jõuab. Juhendajat raske leida. Kahtlused selle ideega edasi liikumisel
+
+### Alternatiivsete ideedega edasi minemine
+* Täna plaanis kõne ühe valdkonnas tegutseva tuttavaga ideekorjeks lõputöö ja praktikakoha leidmise osas.
+
 ## 25.oktoober
 
 ### Idee: CNC pingi tarkvara uuendamine
