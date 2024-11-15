@@ -10,6 +10,7 @@ Oled jõudnud minu lõputööd ja selle valmimise protsessi kirjeldavale lehele.
 
 ### Alternatiivsete ideedega edasi minemine
 * Plaanis täna kõne valdkonnas tegutseva tuttavaga lõputöö ja praktikakohtade osas. Ideede ja kontaktide korje.
+* https://avaandmed.eesti.ee/ avaandmetega midagi teha
 
 ## 25.oktoober
 
