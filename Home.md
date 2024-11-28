@@ -2,6 +2,22 @@ Oled jõudnud minu lõputööd ja selle valmimise protsessi kirjeldavale lehele.
 
 # Tere tulemast!
 
+## 28. november
+### CNC controlleri ja tarkvara uuendamine -> G-code assembler
+* Masinat jooksutb Mach 3, millele on juurde ehitatud tööriistavaheti. Vectricu Mach3 postprotsessor genereerib iga tööriista jaoks eraldi faili. See tähendab, et detail, mis kasutab 3 eri läbimõõduga puuri, tuleb hetkel toota 3 erineva programmiga. Idee seisneb selles, et kasutajaliideses saab operaator valida nupuvajutuse abil kausta, kus on sees kõik detaili töötlemise failid ning sellega liidab nendes oleva info kokku ning genereeriks ja salvestaks ühe failina info.
+* On esinenud vigasid tööriistavahetuse testimisel. Vaja veenduda eelnevalt, et tööriistavahetusega programm läheb tööle. Vajadusel VB tööriistavahetuse macrot parandada. 
+* Järgmine samm on selgitada välja, kas see lahendab kliendi vajaduse ning säilitab tema jaoks ühtlase töövoolu.
+* Vaja: tööriistavahetusega näidisprogrammi, näidiseid kokkuliitmist vajavatest failidest.
+### Programmeerimiskeele valik
+* Kõik VBScriptis VS VBScripti kasutamine välise scripti (Python/C#/...) käivitamiseks
+* Stack?
+
+
+### Alternatiivsed ideed
+* wordpressi plugin - päeva mõtte näitamiseks (igal päeval on oma mõte ja vastavalt kuupäevale neid kuvatakse, ajatsooni arvestades)
+* Finantside haldamise rakendus, uurida https://www.lhv.ee/et/open-banking - seadusandlus keeruline.
+* Interaktiivne õpimäng - veebimäng, mis õpetab noorematele lastele programmeerimise või muu teema aluseid. Nt touch typing. Olemas on https://pelala.net/klahvu/
+
 ## 15.november
 
 ### Idee: CNC pingi tarkvara uuendamine
