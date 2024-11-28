@@ -10,7 +10,24 @@ Oled jõudnud minu lõputööd ja selle valmimise protsessi kirjeldavale lehele.
 * Vaja: tööriistavahetusega näidisprogrammi, näidiseid kokkuliitmist vajavatest failidest.
 ### Programmeerimiskeele valik
 * Kõik VBScriptis VS VBScripti kasutamine välise scripti (Python/C#/...) käivitamiseks
-* Stack?
+> Kirjutada VBScripti makro, mis käivitab välise skripti või rakenduse (nt Python, C#).
+> Välise skripti roll: avab kausta valiku dialoogi, ühendab G-koodi failid ja salvestab lõpliku faili.
+> Plussid: Rohkem paindlikkust ja kaasaegsete programmeerimiskeelte võimekust.
+> Miinused: Nõuab keerukamat seadistust ja välist tööriista haldamist.
+>* Installida ja seadistada lisaprogramm või keel (nt Python, C#, jne).
+>* Tagada, et programm töötab Mach3 keskkonnas: veenduda, et teekonnad ja failid on õiges kohas.
+>* Hooldada ja uuendada väliste skriptide koodi: näiteks, kui midagi läheb valesti või on vaja muuta funktsionaalsust.
+* Stack
+>* Mach3 – CNC juhtimistarkvara, mis kasutab makrode ja kohandatud skriptide kaudu masina töötlust.
+>* VBScript – Mach3 makrode kirjutamiseks automatiseeritud ülesannete ja tegevuste käivitamiseks.
+>* Vectric – Kasutatakse CNC masina jaoks G-koodi failide kujundamiseks ja genereerimiseks.
+>* Notepad – G-koodi failide kiireks käsitsi redigeerimiseks, kui on vaja teha muudatusi enne nende töötlemist.
+>* Python + VBScript Integratsioon.
+
+### Mis võiks lisaks teha
+* tooriku pööramisega programm / kahepoolse töötlusegal toorik
+* kasutajaliidese lihtsustamine ja kasutajasõbralikumaks muutmine
+* ...
 
 
 ### Alternatiivsed ideed
