@@ -2,6 +2,10 @@ Oled jõudnud minu lõputööd ja selle valmimise protsessi kirjeldavale lehele.
 
 # Tere tulemast!
 
+## 13. detsember
+* Võtsin teise masina tööprogrammid, et neid analüüsida. 
+* Failid on .cn laiendiga. Uurisin, kuidas seda infot kätte saada ja kasutada. Otsustasin [Pythoniga](https://www.youtube.com/watch?v=699jkjLJGyM&list=PLpykv05eUR0rAuaLnybkZORnCwyND4CV4&ab_channel=LukeDataManager) seda manipuleerida.
+
 ## 28. november
 ### CNC controlleri ja tarkvara uuendamine -> G-code assembler
 * Masinat jooksutb Mach 3, millele on juurde ehitatud tööriistavaheti. Vectricu Mach3 postprotsessor genereerib iga tööriista jaoks eraldi faili. See tähendab, et detail, mis kasutab 3 eri läbimõõduga puuri, tuleb hetkel toota 3 erineva programmiga. Idee seisneb selles, et kasutajaliideses saab operaator valida nupuvajutuse abil kausta, kus on sees kõik detaili töötlemise failid ning sellega liidab nendes oleva info kokku ning genereeriks ja salvestaks ühe failina info.
