@@ -4,7 +4,8 @@ Oled jõudnud minu lõputööd ja selle valmimise protsessi kirjeldavale lehele.
 
 ## 13. detsember
 * Võtsin teise masina tööprogrammid, et neid analüüsida. 
-* Failid on .cn laiendiga. Uurisin, kuidas seda infot kätte saada ja kasutada. Otsustasin [Pythoniga](https://www.youtube.com/watch?v=699jkjLJGyM&list=PLpykv05eUR0rAuaLnybkZORnCwyND4CV4&ab_channel=LukeDataManager) seda manipuleerida. [Lisamaterjal](https://zenodo.org/records/10997447).
+* Failid on .cn laiendiga. Uurisin selle kohta.
+* Insatallisin xarray, netcdf4, 
 
 ## 28. november
 ### CNC controlleri ja tarkvara uuendamine -> G-code assembler
