@@ -2,10 +2,14 @@ Oled jõudnud minu lõputööd ja selle valmimise protsessi kirjeldavale lehele.
 
 # Tere tulemast!
 
+## 20. detsember
+* Testisin manuaalselt pingitööriistavahetuse toimimist - ok
+* Testisin programmi, kus tööriistavahetus sees. Masin käivitas teise spindli enne, kui esimene oli seisma jäänud. Vaja kohaldada tööriistavahetuse makrot. Proovida, kas ooteaja lisamine lahendab probleemi.
+
 ## 13. detsember
 * Võtsin teise masina tööprogrammid, et neid analüüsida. 
 * Failid on .cn laiendiga. Uurisin selle kohta.
-* Insatallisin xarray, netcdf4, 
+* Sain selle masina G-koodi lahti
 
 ## 28. november
 ### CNC controlleri ja tarkvara uuendamine -> G-code assembler
