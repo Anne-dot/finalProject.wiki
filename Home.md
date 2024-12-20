@@ -7,6 +7,7 @@ Oled jõudnud minu lõputööd ja selle valmimise protsessi kirjeldavale lehele.
 * Testisin programmi, kus tööriistavahetus sees. Masin käivitas teise spindli enne, kui esimene oli seisma jäänud. Vaja kohaldada tööriistavahetuse makrot. Proovida, kas ooteaja lisamine lahendab probleemi.
 * Testisin edukalt mitme tööriistaga programmi, Tööiistavahetus vajab veel timmimist, kuid hetkel toimib.
 * Aeg: ca 3 tundi.
+* Järgmine samm: kuidas tõlkida LNC freesimise ja puurimisega programm mach3 toimivaks. Mis on erinevad võimalused ning nende plussid ja miinused. Seadistused, tööriistanumbrid ning koordinaatsüsteemid on erinevad, kas Vectricu kaudu template'ide kasutamine on mõeldav. Kuidas horisontaalset puurimist edasi anda ja kuidas puuride koordinaatidele offsette ja turvalisi kõrguseid ja kauguseid panna saab?
 
 ## 13. detsember
 * Võtsin teise masina tööprogrammid, et neid analüüsida. 
