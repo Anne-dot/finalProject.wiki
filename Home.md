@@ -3,6 +3,10 @@ Oled jõudnud minu lõputööd ja selle valmimise protsessi kirjeldavale lehele.
 # Tere tulemast!
 
 ## 8. jaanuar
+Analüüsisin erinevaid võimalusi Mach3 tööriistade andmebaasi, Vectricu genereeritava g-koodi ja kohandatud macro kombineerimiseks. Kasutasin chat gpt abi. 
+![image](https://github.com/user-attachments/assets/554d7aec-4a93-4210-9d5b-d73b54a2b0b1)
+* Aeg: ca 3 tundi.
+ 
 
 
 ## 20. detsember
