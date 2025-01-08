@@ -3,9 +3,10 @@ Oled jõudnud minu lõputööd ja selle valmimise protsessi kirjeldavale lehele.
 # Tere tulemast!
 
 ## 8. jaanuar
-Analüüsisin erinevaid võimalusi Mach3 tööriistade andmebaasi, Vectricu genereeritava g-koodi ja kohandatud macro kombineerimiseks. Kasutasin chat gpt abi. 
+Analüüsisin erinevaid võimalusi Mach3 tööriistade andmebaasi, Vectricu genereeritava g-koodi ja kohandatud macro kombineerimiseks. Kasutasin chat gpt abi. Valisin välja, kuidas edasi minna.
 ![image](https://github.com/user-attachments/assets/554d7aec-4a93-4210-9d5b-d73b54a2b0b1)
 * Aeg: ca 3 tundi.
+* Järgmine samm on testida, kas Vectricu template'idega on seda lihtne ja mugav teha. Vaja kliendiga suhelda sel teemal. Ise saan hakata macrot kirjutama, mis toimib T281 jaoks nii, et valib t28 ja teeb vajalikud offsetid.
  
 
 
