@@ -2,6 +2,9 @@ Oled jõudnud minu lõputööd ja selle valmimise protsessi kirjeldavale lehele.
 
 # Tere tulemast!
 
+## 8. jaanuar
+
+
 ## 20. detsember
 * Testisin manuaalselt pingitööriistavahetuse toimimist - ok
 * Testisin programmi, kus tööriistavahetus sees. Masin käivitas teise spindli enne, kui esimene oli seisma jäänud. Vaja kohaldada tööriistavahetuse makrot. Proovida, kas ooteaja lisamine lahendab probleemi.
