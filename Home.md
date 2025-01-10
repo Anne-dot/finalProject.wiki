@@ -5,10 +5,10 @@ Oled jõudnud minu lõputööd ja selle valmimise protsessi kirjeldavale lehele.
 ## 10. jaanuar 2025
 Tõmbasin ezdxf-i Pythonile ja analüüsisin chatgpt-ga faili andmeid ja proovisin leida, kus on tooriku koordinaadid ja kuidas puurimiste info seal on kajastatud. 
 * tooriku nurkade koordinaadid xy tasandil
-*![image](https://github.com/user-attachments/assets/525d59bd-060c-4b1e-920c-7acbe1b9012a)
+* ![image](https://github.com/user-attachments/assets/525d59bd-060c-4b1e-920c-7acbe1b9012a)
 
 * puurimiste info
-*![image](https://github.com/user-attachments/assets/01374923-9717-4f95-9fe6-bd776b810fda)
+* ![image](https://github.com/user-attachments/assets/01374923-9717-4f95-9fe6-bd776b810fda)
 
 
 ## 9. jaanuar 2025
