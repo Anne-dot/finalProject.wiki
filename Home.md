@@ -2,7 +2,19 @@ Oled jõudnud minu lõputööd ja selle valmimise protsessi kirjeldavale lehele.
 
 # Tere tulemast!
 
-## 8. jaanuar
+## 10. jaanuar 2025
+Tõmbasin ezdxf-i Pythonile ja analüüsisin chatgpt-ga faili andmeid ja proovisin leida, kus on tooriku koordinaadid ja kuidas puurimiste info seal on kajastatud. 
+* tooriku nurkade koordinaadid xy tasandil
+*![image](https://github.com/user-attachments/assets/525d59bd-060c-4b1e-920c-7acbe1b9012a)
+
+* puurimiste info
+*![image](https://github.com/user-attachments/assets/01374923-9717-4f95-9fe6-bd776b810fda)
+
+
+## 9. jaanuar 2025
+Vahepeal selgus, et Vectricuga ei saa horisontaalse puurimise lisandudes edasi minna. 
+
+## 8. jaanuar 2025
 Analüüsisin erinevaid võimalusi Mach3 tööriistade andmebaasi, Vectricu genereeritava g-koodi ja kohandatud macro kombineerimiseks. Kasutasin chat gpt abi. Valisin välja, kuidas edasi minna.
 ![image](https://github.com/user-attachments/assets/554d7aec-4a93-4210-9d5b-d73b54a2b0b1)
 * Aeg: ca 3 tundi.
