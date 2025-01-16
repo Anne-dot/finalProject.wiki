@@ -7,7 +7,10 @@ Oled jõudnud minu lõputööd ja selle valmimise protsessi kirjeldavale lehele.
 * Mõte teha horisontaalse puurimise jaoks lihtsa scripti. Enne vaja kliendiga rääkida tooriku mõõtmete ja puurimiste asukohtadest, mis muutuvad seoses kandi paksusega.
 * Soovitus arutada TA-22 Kareliga 2D ja 3D tarkvara kohta.
 * Küsisin analüüsiks lisa faile.
-ca 30 min
+* Analüüsisin dxf i edasi ja teisendasin koordinaate, et hakata testimiseks g-koodi näidist koostama.
+*
+![image](https://github.com/user-attachments/assets/be23b6cc-97ed-43cc-9956-268685a40bb6)
+* ca 2h
 
 ## 10. jaanuar 2025
 Tõmbasin ezdxf-i Pythonile ja analüüsisin chatgpt-ga faili andmeid ja proovisin leida, kus on tooriku koordinaadid ja kuidas puurimiste info seal on kajastatud. 
