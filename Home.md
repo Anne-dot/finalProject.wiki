@@ -2,6 +2,13 @@ Oled jõudnud minu lõputööd ja selle valmimise protsessi kirjeldavale lehele.
 
 # Tere tulemast!
 
+## 16. jaanuar 2025
+* Arutasin koolis lõputöö projekti edenemist.
+* Mõte teha horisontaalse puurimise jaoks lihtsa scripti. Enne vaja kliendiga rääkida tooriku mõõtmete ja puurimiste asukohtadest, mis muutuvad seoses kandi paksusega.
+* Soovitus arutada TA-22 Kareliga 2D ja 3D tarkvara kohta.
+* Küsisin analüüsiks lisa faile.
+ca 30 min
+
 ## 10. jaanuar 2025
 Tõmbasin ezdxf-i Pythonile ja analüüsisin chatgpt-ga faili andmeid ja proovisin leida, kus on tooriku koordinaadid ja kuidas puurimiste info seal on kajastatud. 
 * tooriku nurkade koordinaadid xy tasandil
