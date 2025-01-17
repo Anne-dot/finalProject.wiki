@@ -2,6 +2,9 @@ Oled jõudnud minu lõputööd ja selle valmimise protsessi kirjeldavale lehele.
 
 # Tere tulemast!
 
+## 17. jaanuar 2025
+* Proovin luua horisontaalse puurimise tööriista kasutamise võimekust ja ohutust. Lisasin Issued. 2h
+
 ## 16. jaanuar 2025
 * Arutasin koolis lõputöö projekti edenemist.
 * Mõte teha horisontaalse puurimise jaoks lihtsa scripti. Enne vaja kliendiga rääkida tooriku mõõtmete ja puurimiste asukohtadest, mis muutuvad seoses kandi paksusega.
