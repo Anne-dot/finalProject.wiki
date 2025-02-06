@@ -1,4 +1,4 @@
-# Sissejuhatus: Mach3 M6Start Makro Eesmärk ja Ohutus
+# Sissejuhatus: Mach3 M6Start makro eesmärk ja ohutus
 
 M6Start makro on Mach3 CNC-tarkvaras loodud tööriistavahetuse automatiseerimiseks, aidates tagada protsessi täpsuse ja sujuvuse. Selle makro peamine eesmärk on:
 
@@ -8,33 +8,33 @@ M6Start makro on Mach3 CNC-tarkvaras loodud tööriistavahetuse automatiseerimis
 - Vähendada käsitsi sekkumist ja vigade riski automatiseerimise abil.  
 
 Ohutus on M6Start makro kasutamisel ülimalt oluline. Vale seadistus või tähelepanematus võib põhjustada masina kahjustusi või ohustada operaatori turvalisust. Seetõttu tuleks:  
-- Kontrollida alati tööriistavahetuse makro käitumist simuleerimisrežiimis enne tootmiskeskkonnas kasutamist.  
+- Alati kontrollida tööriistavahetuse makro käitumist simuleerimisrežiimis enne tootmiskeskkonnas kasutamist.  
 - Veenduda, et masin peatub turvalises asendis enne tööriistavahetuse alustamist.  
 - Lisada makrosse turvameetmed, nagu staatuse kontroll ja veakäsitlus, et ennetada ootamatuid olukordi.  
 
 Hästi planeeritud ja turvaliselt rakendatud M6Start makro mitte ainult ei tõsta tootlikkust, vaid tagab ka masina ja operaatori ohutuse. 
 
-# M6Start Makro Modulariseerimise Ülevaade
+# M6Start makro modulariseerimise ülevaade
 
 ## Algseis
 - Monoliitne makro, kus kogu loogika oli ühes failis
 - Vastutusalade eraldamine puudus
 - Piiratud veaotsingu võimalused
-- Algne makro -LISA LINK NÄIDISELE
+- [Algne M6Start makro](https://github.com/Anne-dot/finalProject/blob/main/documentation/examples/M6Start/M6Start_initial.m1s) millega masin töötas
 
-## Modulariseerimise Muudatused
+## Modulariseerimise muudatused
 1. Konstandihaldus
-   - Konstandid viidi eraldi faili `tool_constants.m1s`
+   - Konstandid viidi eraldi [faili](https://github.com/Anne-dot/finalProject/blob/main/documentation/examples/M6Start/tool_constants.m1s) `tool_constants.m1s`
    - Konfiguratsiooniväärtused tsentraliseeriti
    - Lisati teavitused konstantide laadimise kohta veaotsingu tarbeks
 
 2. Signaalihaldus
-   - Loodi fail `signal_mapping.m1s` väljundsignaalide määratlemiseks
-   - Signaalide lähtestamisloogika viidi faili `signal_deactivation.m1s`
-   - Lisati fail `signal_activation.m1s` signaalide aktiveerimise protsessi jaoks
+   - Loodi [fail](https://github.com/Anne-dot/finalProject/blob/main/documentation/examples/M6Start/signal_mapping.m1s) `signal_mapping.m1s` väljundsignaalide määratlemiseks
+   - Signaalide lähtestamisloogika viidi [faili](https://github.com/Anne-dot/finalProject/blob/main/documentation/examples/M6Start/signal_deactivation.m1s) `signal_deactivation.m1s`
+   - Lisati [fail](https://github.com/Anne-dot/finalProject/blob/main/documentation/examples/M6Start/signal_activation.m1s) `signal_activation.m1s` signaalide aktiveerimise protsessi jaoks
 
 3. Tööriistade valiku loogika
-   - Select Case plokk viidi täielikult faili `tool_selection.m1s`
+   - Select Case plokk viidi täielikult [faili](https://github.com/Anne-dot/finalProject/blob/main/documentation/examples/M6Start/tool_selection.m1s) `tool_selection.m1s`
    - Lisati teavitused tööriista valiku protsessi kohta veaotsingu tarbeks
 
 4. Veaotsingu täiustused
@@ -47,10 +47,10 @@ Hästi planeeritud ja turvaliselt rakendatud M6Start makro mitte ainult ei tõst
    - Algne loogika säilitati, kuid parandati modulaarset ülesehitust
    - Säilitati olemasolev tööriistavahetuse funktsionaalsus
 
-## Saavutatud Eelised
+## Saavutatud eelised
 - Paranenud koodi loetavus
 - Lihtsam hooldus
 - Tsentraliseeritud konfiguratsioon
 - Täiustatud veaotsingu võimalused
-- Modulaarne ja taaskasutatav kood
+- Modulaarne ja taaskasutatav [kood](https://github.com/Anne-dot/finalProject/blob/main/documentation/examples/M6Start/M6Start_modularized.m1s)
  
