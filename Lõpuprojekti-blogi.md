@@ -2,6 +2,23 @@ Oled jõudnud minu lõputööd ja selle valmimise protsessi kirjeldavale lehele.
 
 # Tere tulemast!
 
+## 5. veebruar
+
+### Windows VirtualBoxi ja Mach3 Demo Versioon
+
+Tegin oma arvutis virtuaalse masina, kasutades Windowsi VirtualBoxis. Seejärel installisin Mach3 demo versiooni, et testida selle funktsioone ja võimalusi. Peamine eesmärk oli uurida, kuidas Mach3 toimetab minu seadistuses, kuna olemasolev **Macro Programmer manual** ei ole täielikult kooskõlas minu versiooni ja seadistusega. Leidsin, et kõik käsud ei tööta ootuspäraselt, mistõttu pidin oma koodiga paari asja ümber kohandama.
+
+## 6. veebruar
+
+### M6Start Makro Modulaarseks Tegemine
+
+Tegin täna M6Start makro modulaarseks, et valmistuda selle täiustamiseks. Täiendamise eesmärk on lisada turvalisust ja töökindlust, et vähendada vigade tekkimise riski ja võimaldada makro kiiremat kohandamist tulevikus. 
+
+Protsessi käigus õppisin palju modulaarse koodikirjutamise kohta. Kõik sammud, kuidas ma makro modulaarseks tegin, ning programmeerimise juhend on dokumenteeritud ja dokumenteeritakse järgnevates dokumentides: 
+* [Makro muutmise ja täiendamise protsess](https://github.com/Anne-dot/finalProject/wiki/M6Start-makro-muutmise-ja-t%C3%A4iendamise-protsess)
+* [Mach3 VBScripti makrode arendamise juhend](https://github.com/Anne-dot/finalProject/wiki/Mach3-VBScript-makrode-arendamise-juhend)
+* [Macro Programmers Reference Manual](https://www.machsupport.com/wp-content/uploads/2013/02/Mach3_V3.x_Macro_Prog_Ref.pdf)
+
 ## 17. jaanuar 2025
 * Proovin luua horisontaalse puurimise tööriista kasutamise võimekust ja ohutust. Lisasin Issued. 2h
 
