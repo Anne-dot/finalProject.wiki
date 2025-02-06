@@ -1,0 +1,64 @@
+# Mach3 VBScript makrode arendamise juhend
+
+## Ülevaade
+See dokumentatsioon annab ülevaate Mach3 versiooni R3.043.22 VBScripti keskonnas makrode arendamise võimalustest ning headest tavadest. See põhineb M6 tööriistavahetuse makro arendusprotsessi käigus tehtud avastustel ja otsustel.
+
+## VBScripti piirangud ja avastused
+
+### Eeltöötluse direktiivid
+- `#expand` on peamine meetod väliste skriptifailide lisamiseks.
+- Stringide ühendamine ei tööta koos `#expand` direktiiviga.
+- Nõuab faili asukoha täieliku aadressi (full path).
+- Direktiiv on väikese tähega (`#expand`, mitte `#Expand`).
+
+### Koodi struktuuri piirangud
+- Piiratud võimalused alamprogrammide ja funktsioonide kasutamiseks.
+- Eelistatakse koodi otsekäivitust.
+- Traditsioonilisi modulaarseid funktsioone ei saa luua.
+- Vajalik koodi lisamine otse läbi `#expand`.
+
+## Koodimise konventsioonid
+
+### Kirjaviisid
+- **Märksõnad**: Esimene täht suure tähega (nt `If`, `Then`).
+- **Sisseehitatud funktsioonid**: Esimene täht suure tähega (nt `Message()`, `Sleep()`).
+- **Muutujad**: camelCase (nt `xOff`, `yOff`).
+- **Konstandid**: KÕIK_SUURTÄHED_KRIIPSUD (nt `DEBUG_MODE`).
+
+## Modulariseerimisstrateegia
+
+### Failide organiseerimine
+Loodi eraldi abifailid:
+1. `tool_constants.m1s`: Salvestab konstantide definitsioonid.
+2. `signal_mapping.m1s`: Väljundsignaalide konfiguratsioonid.
+3. `signal_deactivation.m1s`: Signaalide deaktiveerimise loogika.
+4. `signal_activation.m1s`: Signaalide aktiveerimise loogika.
+5. `tool_selection.m1s`: Tööriista positsioneerimise ja valiku loogika.
+
+### Vigade otsimine
+- Rakendati `DEBUG_MODE` konstant.
+- Lisati testimise jaoks sõnumeid koos `Sleep(1000)` funktsiooniga, et parandada loetavust.
+- Lisati informatiivsed kommentaarid abifailidesse.
+
+## Soovitatavad praktikad
+- Kasutage absoluutseid failiteid.
+- Lisage kommentaare failide kasutamise kohta.
+- Rakendage järjepidev vigade otsimise mehhanism.
+- Säilitage failide selge ja loogiline eraldatus.
+- Kasutage koodi lisamiseks `#expand`.
+
+## Täiendavad soovitused
+- Kaaluge logimismehhanismi loomist tootmiskeskkonnale.
+- Rakendage veakäsitlusstrateegiaid.
+- Dokumenteerige masina spetsiifilised konfiguratsioonid.
+- Looge tsentraliseeritud konfiguratsioonihaldus.
+
+## Tulevased täiustused
+- Uurige põhjalikumaid modulariseerimistehnikaid.
+- Töötage välja standardiseeritud silumisraamistik.
+- Looge terviklik veakäsitluse süsteem.
+
+## Märkused
+- Testige alati põhjalikult simuleerimisrežiimis.
+- Kontrollige makro käitumist enne tootmises kasutamist.
+- Hoidke varukoopiaid originaalmakrodest.
