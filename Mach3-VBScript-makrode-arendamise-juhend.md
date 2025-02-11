@@ -19,11 +19,41 @@ See dokumentatsioon annab ülevaate Mach3 versiooni R3.043.22 VBScripti keskonna
 
 ## Koodimise konventsioonid
 
+## Koodimise konventsioonid
+
 ### Kirjaviisid
 - **Märksõnad**: Esimene täht suure tähega (nt `If`, `Then`).
 - **Sisseehitatud funktsioonid**: Esimene täht suure tähega (nt `Message()`, `Sleep()`).
 - **Muutujad**: camelCase (nt `xOff`, `yOff`).
 - **Konstandid**: KÕIK_SUURTÄHED_KRIIPSUD (nt `DEBUG_MODE`).
+
+### Konstantide organiseerimise põhimõtted
+- **Konstantide järjestus**:
+  1. Debug seaded - mõjutavad kogu programmi käitumist
+  2. Süsteemi rajad (täielikud rajad) - failisüsteemi juurdepääsud
+  3. Masina konfiguratsioon - ajastus ja üldised seaded
+  4. Ohutuse piirangud - masina ohutust tagavad piirangud
+  5. Tööriistade konfiguratsioon - tööriistade seaded ja piirangud
+- **Grupeerimine**: 
+  - Seotud konstandid grupeeritakse kokku
+  - Iga grupp eraldatakse tühja reaga
+  - Grupid järjestatakse üldisemast spetsiifilisemaks
+- **Kommenteerimine**: 
+  - Iga grupp algab selgitava kommentaariga
+  - Kommentaarid kirjeldavad grupi eesmärki ja piiranguid
+- **Näide**:
+```vbscript
+' Debug settings
+'Const DEBUG_MODE = True
+
+' System Paths (Full paths required by VBScript)
+Const BASE_PATH = "C:\Mach3\Macros\AnneMill\"
+Const DATA_PATH = "C:\Mach3\Macros\AnneMill\Data\"
+
+' Machine Configuration
+Const MOVEMENT_TIMEOUT = 10000  ' Movement verification timeout
+Const SPINDLE_STOP_WAIT = 5000 ' Wait time after spindle stop
+```
 
 ### Sõnumite ja koodi vormistus
 - **Debug sõnumid**: Kasutage eesliidet "Debug:" (nt `Message("Debug: Waiting for spindle")`).
