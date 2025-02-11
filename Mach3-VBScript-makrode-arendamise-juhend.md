@@ -56,6 +56,9 @@ Loodi eraldi abifailid:
 - Konkreetsete komponentide lihtsam silumine
 - Puhas tootmiskood, säilitades samal ajal silumise võimalused
 
+Siin on markdowni tekst näite jaoks ja sealt edasi:
+
+```markdown
 #### Näide test-faili struktuurist:
 ```vbscript
 ' test_spindle_safety.m1s
@@ -66,6 +69,7 @@ Loodi eraldi abifailid:
 
 #expand "C:\Mach3\macros\AnneMill\helper_functions\config.m1s"
 ...
+```
 
 ## Soovitatavad praktikad
 - Kasutage absoluutseid failiteid.
