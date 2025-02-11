@@ -25,6 +25,22 @@ See dokumentatsioon annab ülevaate Mach3 versiooni R3.043.22 VBScripti keskonna
 - **Muutujad**: camelCase (nt `xOff`, `yOff`).
 - **Konstandid**: KÕIK_SUURTÄHED_KRIIPSUD (nt `DEBUG_MODE`).
 
+### Sõnumite ja koodi vormistus
+- **Debug sõnumid**: Kasutage eesliidet "Debug:" (nt `Message("Debug: Waiting for spindle")`).
+- **If/Then struktuur**: 
+  - Kasutage reavahetust ja taanet peale If/Then
+  - Lõpetage alati `End If`-ga
+  - Ühtne tühikute kasutus võrdlustes: `If (x = 1) Then`
+- **While struktuur**:
+  - Kasutage reavahetust ja taanet tsükli sees
+  - Lõpetage alati `Wend`-ga
+- **Sleep kasutus**: 
+  - Debug režiimis kasutage `Sleep(1000)` sõnumite järel
+  - Ühtne sulgude kasutus: `Sleep(1000)` mitte `Sleep 1000`
+- **Tingimuste vormistus**:
+  - Kasutage sulge keerukate tingimuste ümber
+  - Ühtne tühikute kasutus operaatorite ümber: `(Timer()*1000 - startTime)`
+
 ## Modulariseerimisstrateegia
 
 ### Failide organiseerimine
