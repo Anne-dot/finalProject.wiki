@@ -55,6 +55,26 @@ Const MOVEMENT_TIMEOUT = 10000  ' Movement verification timeout
 Const SPINDLE_STOP_WAIT = 5000 ' Wait time after spindle stop
 ```
 
+### Konfiguratsioonifaili struktuur
+Konfiguratsioonifail (`config.m1s`) on keskne koht masina seadistuste haldamiseks.
+
+- **Faili asukoht**: 
+  - Peab asuma helper_functions kaustas
+  - Kasutatakse täielikku failiteed (#expand nõue)
+
+- **Struktuur ja sisu**:
+  1. Standardne faili päis
+  2. Debug seaded töövoo kontrollimiseks
+  3. Süsteemi rajad ja failide asukohad
+  4. Masina põhiseaded (ajastus, liikumised)
+  5. Ohutusega seotud konstandid
+  6. Tööriistade konfiguratsioon
+
+- **Kasutamine teistes failides**:
+  ```vbscript
+  #expand "C:\Mach3\Macros\AnneMill\helper_functions\config.m1s"
+  ```
+
 ### Sõnumite ja koodi vormistus
 - **Debug sõnumid**: Kasutage eesliidet "Debug:" (nt `Message("Debug: Waiting for spindle")`).
 - **If/Then struktuur**: 
