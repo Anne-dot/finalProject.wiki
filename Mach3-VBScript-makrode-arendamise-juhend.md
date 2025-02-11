@@ -40,6 +40,33 @@ Loodi eraldi abifailid:
 - Lisati testimise jaoks sõnumeid koos `Sleep(1000)` funktsiooniga, et parandada loetavust.
 - Lisati informatiivsed kommentaarid abifailidesse.
 
+### Moodulite testimine ja DEBUG_MODE kasutamine
+- Iga moodul sisaldab oma DEBUG_MODE konstanti, võimaldades iseseisvat testimist
+- Mooduli lokaalne DEBUG_MODE kommenteeritakse välja, kui moodulit ei testita
+- Peamooduli (M6Start.m1s) DEBUG_MODE kontrollib kogu tööriistavahetuse protsessi töövoolu
+
+#### Testimise põhimõtted:
+1. Korraga tohib olla aktiivne ainult üks DEBUG_MODE
+2. Mooduli lokaalse DEBUG_MODE peab enne muudatuste salvestamist välja kommenteerima
+3. Moodulite testimiseks kasutatakse eraldi testfaile (näiteks test_spindle_safety.m1s)
+4. Integreeritud testimist juhib M6Start.m1s faili DEBUG_MODE
+
+#### Lähenemise eelised:
+- Moodulite iseseisev testimine
+- Konkreetsete komponentide lihtsam silumine
+- Puhas tootmiskood, säilitades samal ajal silumise võimalused
+
+#### Näide test-faili struktuurist:
+```vbscript
+' test_spindle_safety.m1s
+' Tests if spindle safety logic works
+
+' Uncomment for module testing
+'Const DEBUG_MODE = True  
+
+#expand "C:\Mach3\macros\AnneMill\helper_functions\config.m1s"
+...
+
 ## Soovitatavad praktikad
 - Kasutage absoluutseid failiteid.
 - Lisage kommentaare failide kasutamise kohta.
