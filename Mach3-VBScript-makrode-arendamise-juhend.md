@@ -115,6 +115,51 @@ Loodi eraldi abifailid:
 4. `signal_activation.m1s`: Signaalide aktiveerimise loogika.
 5. `tool_selection.m1s`: Tööriista positsioneerimise ja valiku loogika.
 
+### CSV Failide Struktuur ja Kasutus
+
+#### tool_properties.csv
+Tööriistade omaduste ja staatuse jälgimiseks.
+
+- **Struktuur**:
+  - ToolNumber: Tööriista number (Integer)
+  - ToolType: Tööriista tüüp (String)
+  - ToolDirection: Tööriista suund (Float)
+  - Diameter: Tööriista diameeter (String)
+  - Notes: Täiendavad märkused (String)
+  - in_spindle: Mis spindlis tööriist asub (Integer)
+  - last_change_time: Viimase vahetuse aeg (String)
+
+- **Kasutus tööriistavahetuses**:
+  1. Tööriista asukoha kontroll
+     - Kontrollitakse 'in_spindle' väärtust
+     - 0: tööriist ei ole spindlis
+     - 1: tööriist on spindlis M1
+     - 2: tööriist on spindlis M2
+  
+  2. Automaatse/manuaalse vahetuse määramine
+     - Kui siht-tööriist on õiges spindlis → automaatne
+     - Kui siht-tööriist pole spindlis → manuaalne (liigub TC_X, TC_Y)
+  
+  3. Ajaloo jälgimine
+     - Salvestatakse viimase vahetuse aeg
+     - Võimaldab jälgida tööriista kasutust
+
+#### direction_codes.csv
+Tööriista suuna ja liikumise info.
+
+- **Struktuur**:
+  - direction_code: Suuna kood (Integer)
+  - description: Suuna kirjeldus (String)
+  - axis: Telg (String)
+  - movement: Liikumise info (String)
+
+- **Kasutus tööriistavahetuses**:
+  1. Tööriista orientatsiooni määramine
+  2. Liikumissuuna valimine vahetuse ajal
+  3. Ohutuse tagamine spindli liikumisel
+
+**Märkus**: Need struktuurid on prototüübid ja võivad arenduse käigus muutuda.
+
 ### Vigade otsimine
 - Rakendati `DEBUG_MODE` konstant.
 - Lisati testimise jaoks sõnumeid koos `Sleep(1000)` funktsiooniga, et parandada loetavust.
