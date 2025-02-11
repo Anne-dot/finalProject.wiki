@@ -14,6 +14,12 @@ Ohutus on M6Start makro kasutamisel ülimalt oluline. Vale seadistus või tähel
 
 Hästi planeeritud ja turvaliselt rakendatud M6Start makro mitte ainult ei tõsta tootlikkust, vaid tagab ka masina ja operaatori ohutuse. 
 
+Masina referentspunkt:
+- Masin refereeritakse ("homing") masina sisselülitamisel
+- Pärast refereerimist teab masin oma absoluutset positsiooni masina koordinaatsüsteemis (G53)
+- Masin säilitab oma positsiooniteadlikkuse kogu töö vältel
+- Korduvat refereerimist töö käigus ei ole vaja
+
 # M6Start makro modulariseerimise ülevaade
 
 ## Algseis
@@ -36,6 +42,11 @@ Hästi planeeritud ja turvaliselt rakendatud M6Start makro mitte ainult ei tõst
 3. Tööriistade valiku loogika
    - Select Case plokk viidi täielikult [faili](https://github.com/Anne-dot/finalProject/blob/main/documentation/examples/M6Start/tool_selection.m1s) `tool_selection.m1s`
    - Lisati teavitused tööriista valiku protsessi kohta veaotsingu tarbeks
+   - Tööriista valideerimine toimub läbi Select Case struktuuri:
+     * Tööriistad 1-10: M1 spindel
+     * Tööriistad 11-20: M2 spindel
+     * Tööriistad 21+: Automaatne vahetus
+     * Tundmatu tööriista korral kuvatakse veateade ja peatatakse töö
 
 4. Veaotsingu täiustused
    - Rakendati konstant `DEBUG_MODE`
