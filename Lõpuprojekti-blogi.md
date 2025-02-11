@@ -2,15 +2,21 @@ Oled jõudnud minu lõputööd ja selle valmimise protsessi kirjeldavale lehele.
 
 # Tere tulemast!
 
-## 5. veebruar
+##
 
-### Windows VirtualBoxi ja Mach3 Demo Versioon
+Uurin viise, kuidas AI (Claude AI) oma tööprotsessi jaoks tööle panna. Kuna m1s faile ei saa üles laadida, siis lasin tal teha python scripti, millega kaustas leiduvad valed failid text failideks teisendada ja eraldi ühetasandilisse kausta paigutada. See võimaldab mul github repost kõige värskemad failid ülesande alguses Claude AI-le üles laadida ning lühendada projektist ülevaate andmiseks kuluvat aega.
 
-Tegin oma arvutis virtuaalse masina, kasutades Windowsi VirtualBoxis. Seejärel installisin Mach3 demo versiooni, et testida selle funktsioone ja võimalusi. Peamine eesmärk oli uurida, kuidas Mach3 toimetab minu seadistuses, kuna olemasolev **Macro Programmer manual** ei ole täielikult kooskõlas minu versiooni ja seadistusega. Leidsin, et kõik käsud ei tööta ootuspäraselt, mistõttu pidin oma koodiga paari asja ümber kohandama.
+## 10. veebruar
+
+Täiendasin M6Start makrot. Ei saanud veel testida.
+
+## 7. veebruar
+
+Täiendasin M6Start makrot turvalisust suurendavate täiendustega, kuid ei saanud neid katsetada, pingi rikke tõttu. Ootan probleemi lahenemist.
 
 ## 6. veebruar
 
-### M6Start Makro Modulaarseks Tegemine
+### M6Start makro modulaarseks tegemine
 
 Tegin täna M6Start makro modulaarseks, et valmistuda selle täiustamiseks. Täiendamise eesmärk on lisada turvalisust ja töökindlust, et vähendada vigade tekkimise riski ja võimaldada makro kiiremat kohandamist tulevikus. 
 
@@ -18,6 +24,12 @@ Protsessi käigus õppisin palju modulaarse koodikirjutamise kohta. Kõik sammud
 * [Makro muutmise ja täiendamise protsess](https://github.com/Anne-dot/finalProject/wiki/M6Start-makro-muutmise-ja-t%C3%A4iendamise-protsess)
 * [Mach3 VBScripti makrode arendamise juhend](https://github.com/Anne-dot/finalProject/wiki/Mach3-VBScript-makrode-arendamise-juhend)
 * [Macro Programmers Reference Manual](https://www.machsupport.com/wp-content/uploads/2013/02/Mach3_V3.x_Macro_Prog_Ref.pdf)
+
+## 5. veebruar
+
+### Windows VirtualBoxi ja Mach3 Demo Versioon
+
+Tegin oma arvutis virtuaalse masina, kasutades Windowsi VirtualBoxis. Seejärel installisin Mach3 demo versiooni, et testida selle funktsioone ja võimalusi. Peamine eesmärk oli uurida, kuidas Mach3 toimetab minu seadistuses, kuna olemasolev **Macro Programmer manual** ei ole täielikult kooskõlas minu versiooni ja seadistusega. Leidsin, et kõik käsud ei tööta ootuspäraselt, mistõttu pidin oma koodiga paari asja ümber kohandama.
 
 ## 17. jaanuar 2025
 * Proovin luua horisontaalse puurimise tööriista kasutamise võimekust ja ohutust. Lisasin Issued. 2h
