@@ -41,6 +41,20 @@ See dokumentatsioon annab ülevaate Mach3 versiooni R3.043.22 VBScripti keskonna
   - Kasutage sulge keerukate tingimuste ümber
   - Ühtne tühikute kasutus operaatorite ümber: `(Timer()*1000 - startTime)`
 
+### Faili päise formaat
+- **Kohustuslikud väljad**:
+  - Failinimi: `' Filename: example.m1s`
+  - Eesmärk: `' Purpose: Brief description`
+  - Kasutus: `' Used in: List of parent files`
+  - Staatus: `' Status: [Development/Testing/Production]`
+- **Näide**:
+```vbscript
+' Filename: signal_mapping.m1s
+' Purpose: Defines output signal mapping constants
+' Used in: M6Start.m1s
+' Status: Development
+```
+
 ## Modulariseerimisstrateegia
 
 ### Failide organiseerimine
