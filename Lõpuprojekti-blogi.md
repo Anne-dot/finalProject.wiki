@@ -4,7 +4,9 @@ Oled jõudnud minu lõputööd ja selle valmimise protsessi kirjeldavale lehele.
 
 ## 11. veebruar
 
-Uurin viise, kuidas AI (Claude AI) oma tööprotsessi jaoks tööle panna. Kuna m1s faile ei saa üles laadida, siis lasin tal teha python scripti, millega kaustas leiduvad valed failid text failideks teisendada ja eraldi ühetasandilisse kausta paigutada. See võimaldab mul github repost kõige värskemad failid ülesande alguses Claude AI-le üles laadida ning lühendada projektist ülevaate andmiseks kuluvat aega.
+* Uurin viise, kuidas AI (Claude AI) oma tööprotsessi jaoks tööle panna. Kuna m1s faile ei saa üles laadida, siis lasin tal teha python scripti, millega kaustas leiduvad valed failid text failideks teisendada ja eraldi ühetasandilisse kausta paigutada. See võimaldab mul github repost kõige värskemad failid ülesande alguses Claude AI-le üles laadida ning lühendada projektist ülevaate andmiseks kuluvat aega.
+* Täiendan ja parandan senist dokumentatsiooni projekti Wikis
+* Korrastan repo struktuuri
 
 ## 10. veebruar
 
