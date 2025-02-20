@@ -2,6 +2,11 @@ Oled jõudnud minu lõputööd ja selle valmimise protsessi kirjeldavale lehele.
 
 # Tere tulemast!
 
+## 20. veebruar
+
+* Olen täna erinevate AI-dega liikunud edasi horisontaalse puurimise funktsionaalsuse osas. Kuna teen praktika samas ettevõttes, siis olen proovinud lõpuprojekti ülesannet piiritleda ja panna paika selliselt, et praktikaülesannete õnnestumine või ebaõnnestumine ei saaks lõpuprojektile takistuseks. Lõpuprojekti eesmärk on horisontaalse puurimise funktionaalsuse arendamine, dxf failist horisontaalsetel puurimistele g-koodi kirjutamine, tööriista andmete haldamise funktsionaalsuse ja ui ehitamine. Võimalik, et edasise analüüsi käigus selgub, et see on liiga suur ülesanne ja osa sellest jääb praktikaprojekti hoopis. 
+* AI-ga põrkun pidevalt selle otsa, et ta ei mäleta minu antud konteksti, limiit saab Claude AI-l täis. Tahan ikkagi edasi katsetada, kuidas sellest mulle kasu on ja millal on kiirem ja kindlam ise asjad ära teha.
+
 ## 12.veebruar
 * Lõpuprojekti juhendamiseks võiksin cnc alast juhendamist küsida Kuressaare Ametikoolis Martti Tomsonilt.
 
