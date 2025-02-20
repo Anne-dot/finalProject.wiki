@@ -58,6 +58,11 @@ Masina referentspunkt:
    - Algne loogika säilitati, kuid parandati modulaarset ülesehitust
    - Säilitati olemasolev tööriistavahetuse funktsionaalsus
 
+6. Liikumise ohutus
+   - Loodi [fail](https://github.com/Anne-dot/finalProject/blob/main/documentation/examples/M6Start/movement_verification.m1s) `movement_verification.m1s` liikumise kontrollimiseks
+   - Rakendati timeout'i kontroll kõigile kriitilistele liikumistele
+   - Lisati veateated probleemide tuvastamiseks
+
 ## Saavutatud eelised
 - Paranenud koodi loetavus
 - Lihtsam hooldus
