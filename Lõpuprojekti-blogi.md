@@ -2,6 +2,10 @@ Oled jõudnud minu lõputööd ja selle valmimise protsessi kirjeldavale lehele.
 
 # Tere tulemast!
 
+## 21. veebruar
+
+* Täna tegelen edasi horisontaalse puurimise jaoks vajalike aspektide kaardistamisega, cvs faili struktuuri vajalike väljadega täiendamisega, makrode jaoks vajalike funktsionaalsuste testimsisega ning makro arendamise juhendi täiendamisega.
+
 ## 20. veebruar
 
 * Olen täna erinevate AI-dega liikunud edasi horisontaalse puurimise funktsionaalsuse osas. Kuna teen praktika samas ettevõttes, siis olen proovinud lõpuprojekti ülesannet piiritleda ja panna paika selliselt, et praktikaülesannete õnnestumine või ebaõnnestumine ei saaks lõpuprojektile takistuseks. Lõpuprojekti eesmärk on horisontaalse puurimise funktionaalsuse arendamine, dxf failist horisontaalsetel puurimistele g-koodi kirjutamine, tööriista andmete haldamise funktsionaalsuse ja ui ehitamine. Võimalik, et edasise analüüsi käigus selgub, et see on liiga suur ülesanne ja osa sellest jääb praktikaprojekti hoopis. 
