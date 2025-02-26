@@ -5,7 +5,8 @@ Oled jõudnud minu lõputööd ja selle valmimise protsessi kirjeldavale lehele.
 ## 26. veebruar
 
 ### Tööriista andmete haldamise UI
-Kirjeldasin ära tööriistade andmete haldamise UI esialgse spetsifikatsiooni. Selle põhjal toimub UI funktsionaalne arendamine. Spetsifikatsiooniga saad tutvuda [siin]()
+Kirjeldasin ära tööriistade andmete haldamise UI esialgse spetsifikatsiooni. Selle põhjal toimub UI funktsionaalne arendamine. Spetsifikatsiooniga saad tutvuda [siin](https://github.com/Anne-dot/finalProject/wiki/tool-management-ui-specifications)
+
 
 ## 21. veebruar
 
