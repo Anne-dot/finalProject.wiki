@@ -2,6 +2,11 @@ Oled jõudnud minu lõputööd ja selle valmimise protsessi kirjeldavale lehele.
 
 # Tere tulemast!
 
+## 26. veebruar
+
+### Tööriista andmete haldamise UI
+Kirjeldasin ära tööriistade andmete haldamise UI esialgse spetsifikatsiooni. Selle põhjal toimub UI funktsionaalne arendamine. Spetsifikatsiooniga saad tutvuda [siin]()
+
 ## 21. veebruar
 
 * Täna tegelen edasi horisontaalse puurimise jaoks vajalike aspektide kaardistamisega, cvs faili struktuuri vajalike väljadega täiendamisega, makrode jaoks vajalike funktsionaalsuste testimsisega ning makro arendamise juhendi täiendamisega.

@@ -17,7 +17,17 @@ See dokumentatsioon annab ülevaate Mach3 versiooni R3.043.22 VBScripti keskonna
 - Traditsioonilisi modulaarseid funktsioone ei saa luua.
 - Vajalik koodi lisamine otse läbi `#expand`.
 
-## Koodimise konventsioonid
+### Stringide töötlemise piirangud
+- `Split()` funktsioon ei ole VBScriptis saadaval
+- Stringide tükeldamiseks tuleb kasutada `Mid()` ja `InStr()` funktsioone
+
+### Mittetoetatud käsud ja meetodid
+- Standardsed VBScript objekti meetodid võivad mitte töötada eelduspäraselt
+- Mõned klassikalised VBScript käsud ei pruugi olla toetatud
+
+### CSV-failide töötlemise eripärad
+- Failide lugemiseks vajalik täielik failitee
+- Andmete eraldamiseks kasutatakse käsitsi stringitöötlust
 
 ## Koodimise konventsioonid
 
@@ -76,7 +86,9 @@ Konfiguratsioonifail (`config.m1s`) on keskne koht masina seadistuste haldamisek
   ```
 
 ### Sõnumite ja koodi vormistus
-- **Debug sõnumid**: Kasutage eesliidet "Debug:" (nt `Message("Debug: Waiting for spindle")`).
+- **Sõnumite kuvamine**: 
+  - Kasutage `Message()` funktsiooni 
+  - Debug sõnumid: Kasutage eesliidet "Debug:" (nt `Message("Debug: Waiting for spindle")`)
 - **If/Then struktuur**: 
   - Kasutage reavahetust ja taanet peale If/Then
   - Lõpetage alati `End If`-ga
