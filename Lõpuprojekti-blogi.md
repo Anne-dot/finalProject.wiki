@@ -5,7 +5,10 @@ Oled jõudnud minu lõputööd ja selle valmimise protsessi kirjeldavale lehele.
 ## 26. veebruar
 
 ### Tööriista andmete haldamise UI
-Kirjeldasin ära tööriistade andmete haldamise UI esialgse spetsifikatsiooni. Selle põhjal toimub UI funktsionaalne arendamine. Spetsifikatsiooniga saad tutvuda [siin](https://github.com/Anne-dot/finalProject/wiki/tool-management-ui-specifications)
+Kirjeldasin ära tööriistade andmete haldamise UI esialgse spetsifikatsiooni. Selle põhjal toimub UI funktsionaalne arendamine. Spetsifikatsiooniga saad tutvuda [siin](https://github.com/Anne-dot/finalProject/wiki/tool-management-ui-specifications). Need on vajalikud, kui keegi projektipäeval mul seda edasi arendada aidata tahab.
+
+### Koodiharude kokku liitmine
+Avastasin, et mu wiki oli sattunud teisele koodiharule ja liitsin harud kokku ning sain uusima info GitHubi üles.
 
 
 ## 21. veebruar
