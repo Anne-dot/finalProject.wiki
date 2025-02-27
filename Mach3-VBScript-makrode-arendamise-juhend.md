@@ -17,6 +17,10 @@ See dokumentatsioon annab ülevaate Mach3 versiooni R3.043.22 VBScripti keskonna
 - Traditsioonilisi modulaarseid funktsioone ei saa luua.
 - Vajalik koodi lisamine otse läbi `#expand`.
 
+### Ohutusseaded ja Mustrid
+- **Spindli olek**: Kasuta alati `IsSpindleOn()` enne tööriistavahetust
+- **Timeout-mustrid**: Rakenda ajalõpu kontroll pikematele operatsioonidele
+
 ### Stringide töötlemise piirangud
 - `Split()` funktsioon ei ole VBScriptis saadaval
 - Stringide tükeldamiseks tuleb kasutada `Mid()` ja `InStr()` funktsioone
@@ -214,6 +218,9 @@ Siin on markdowni tekst näite jaoks ja sealt edasi:
 - Rakendage järjepidev vigade otsimise mehhanism.
 - Säilitage failide selge ja loogiline eraldatus.
 - Kasutage koodi lisamiseks `#expand`.
+- Kasutage bititehteid väljundsignaalide juhtimiseks keerukate loogikaskeemide puhul
+- Kontrollige alati liikumise lõppu `While IsMoving()` / `Wend` konstruktsiooniga
+- Kasutage G52 tööriistade positsioneerimiseks pigem kui absoluutseid koordinaate
 
 ## Täiendavad soovitused
 - Kaaluge logimismehhanismi loomist tootmiskeskkonnale.
