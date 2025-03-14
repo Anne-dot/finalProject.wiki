@@ -2,6 +2,66 @@ Oled jõudnud minu lõputööd ja selle valmimise protsessi kirjeldavale lehele.
 
 # Tere tulemast!
 
+## 12.-14. märts 2025
+
+### Tarkvaraprojekti päevad
+
+Koolis oli tarkvaraprojekti päevad, kus saime endale abiks nooremate kursuste õpilased. Nemad olid läbinud Jira ja Confluence'i koolikuse. Eesmärgiks oli, et nemad aitavad meil oma projekte paremini dokumenteerida ja selle käigus samuti Jira ja Confluence'i üheksoos kasutama õppida.
+
+#### Dokumenteerimise väljakutsed
+
+Esimesel päeval jäime poole päeva pealt selle taha toppama, et kuigi ma tean väga selgelt, mida ma teha tahan, siis polnud mul see sama selgelt kirja pandud. Lasin oma tiimi poole päeva pealt koju ning tegelesin 4 tundi sellega, et Project Overview document Confluence'is valmis teha.
+
+#### AI abi dokumenteerimisel
+
+Kasutasin selleks AI abi nõnda, et:
+- Andsin talle kõik oma märkmed ja analüüsid ning otsused
+- Palusin genereerida projekti dokumentatsiooni
+- Vaatasin kriitilise pilguga üle pakutud materjalid
+- Lisasin konteksti ja kommentaare
+- Täpsustasin projekti ulatust ja eesmärke
+
+Protsessi tulemusena sain palju selgemaks:
+- Mida minu projekt täpselt sisaldab
+- Mis jääb projekti scopest välja
+- Kuidas dokumenteerida projekti kõige selgemalt
+
+**Õppetunnid:**
+- Selge dokumentatsioon on võtmetähtsusega
+- AI võib olla abiks struktureerimisel
+- Kriitiline ülevaatamine on oluline
+
+### Teine päev: dokumentatsiooni täiendamine
+
+Teisel päeval selgus, et minu projekt on piisavalt spetsiifiline, et mul polnudki võimalik Epicute ja taskide tegemise ülesandeid eriti jagada. Oleksin tahtnud neid rohkem kaasata, kuid projekti spetsiifikast ja projektipäeva ülesandest lähtuvalt oli seda raske teha.
+
+#### Projekti dokumentatsiooni täiendamine
+- Sain paika kõik Epicud ja esialgsed loogilised taskid
+- Kaaslased aitasid dokumente omavahel linkida ning täiendada
+- Overview põhjal said nad lisada taskidele kuupäevasid jmt.
+
+**Väljakutsed:**
+- Projekti keerukus raskendas kaasõppijate kaasamist
+- Projekti mõistmine nõudis lisaseletusi
+
+**Positiivsed küljed:**
+- Üks grupikaaslane andis väärtuslikku tagasisidet UI spetsifikatsiooni kohta
+- Kaaslased püüdsid parimat võimalikku abi pakkuda
+
+### Kolmas päev: Ettekanne ja selleks valmistumine
+
+Kolmandal päeval täiendasin veel dokumentatsiooni ning valmistusin ettekandeks. Panin kokku ettekande, mille abil cnc programmeerimist teistele lihtsamalt tutvustada ja selgitada.
+
+**Ettekande Eesmärgid:**
+- Teha CNC programmeerimine arusaadavamaks
+- Selgitada projekti tehnilist tausta
+
+## Kokkuvõte
+
+Jira ja Confluence'i võimaluste kohta sain päris palju teada ning jõudsin erinevaid funktsionaalsuseid katsetada. Julgen nüüd oma CV-sse kirjutada, et oskan kasutada Jirat ja Confluenc'i, mis on IT-maailmas laialdaselt kasutusel. 
+
+Projekti jagamine teemadeks ja väiksemateks ülesanneteks aitab mul enda progressi märgata ning ülesande hallatavateks tükkideks teha. Olen kindel, et mulle on sellest projekti jooksul palju kasu, sest sellega on lihtne dokumenteerida oma tööd ja struktureerida tööprotsessi.
+
 ## 26. veebruar
 
 ### Tööriista andmete haldamise UI
