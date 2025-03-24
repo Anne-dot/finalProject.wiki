@@ -2,6 +2,36 @@ Oled jõudnud minu lõputööd ja selle valmimise protsessi kirjeldavale lehele.
 
 # Tere tulemast!
 
+##19-22. märts 2025
+
+### Ma lihtsalt tahtsin faile jagada
+Ma olen päris frustreeritud, sest olen juba kaks päeva pusinud, et saada arenduskeskkond toimima virtuaalse Windowsi ja oma Ubuntu vahel. Tundub nii lihtne asi – lihtsalt jaga kaust, eks? Aga tegelikkus on olnud paras närvikõdi.
+
+### Mida proovisin (ja mis ei töötanud):
+
+#### VirtualBox Shared Folders
+- Kaustade pathide ja mount point’ide segadus  
+- Ühendus ei hakanudki vaatamata korduvatele katsetele tööle
+
+#### Windows File Sharing (SMB/CIFS)
+- Bridged networking toimis (IP ühendus olemas)
+- Jagamisõigused seadistatud
+- Loodud spetsiaalne kasutaja `shareuser`
+- Tulemüüri erandid lisatud
+- Erinevad mount’i katsetused
+- Püsivad õiguste probleemid vaatamata katsetele seda erinevatel viisidel lahendada
+
+### Praegune lahendus: **GitHub**
+- Teen eraldi repod Mach3 failide jaoks
+- Ubuntu ja Windows kloonivad sama repot
+- Failide liikumine käib `git push` / `git pull` kaudu
+- Hiljem ühendada ka oma wiki repo uue puhtalt lehelt alustatud github repoga
+
+See lahendus väldib kõiki eelnevaid jamasid ja boonuseks on sel ka versioonihalduse, ajalugu ja varukoopia.
+
+Kas see on ideaalne? Kas see on parim lahendus? Ei tea. Aga praegu annab see mulle vähemalt natukenegi lootust failihaluduses korda luua.
+
+
 ## 12.-14. märts 2025
 
 ### Tarkvaraprojekti päevad
