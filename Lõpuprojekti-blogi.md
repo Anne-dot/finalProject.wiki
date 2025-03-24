@@ -2,6 +2,11 @@ Oled jõudnud minu lõputööd ja selle valmimise protsessi kirjeldavale lehele.
 
 # Tere tulemast!
 
+## 24. märts 2025
+
+### Ma vist ei jõuagi lõputööni
+Tegelesin täna pool päeva githubi süsteemi üles seadmisega. Ma saan aru, kui oluline see tegelikult projekti ja selle haldamise seisukohalt on. Paraku see ei ole üldse huvitav ja ma tahaksin väga töö endaga edasi minna. Igatahes on mul nüüd kaks asja hästi: Jira + Confluence aitavad mul dokumentatsiooni ja ülesanded hallata ja Github faile arvutite vahel turvalisemalt jagada. Homme on uus päev ja ma teen palju jõuan ja proovin endaga vahelduseks leebem olla, sest ma tõesti teen nii mahukat ja struktureeritud projekti elus esimest korda.
+
 ## 19-22. märts 2025
 
 ### Ma lihtsalt tahtsin faile jagada
