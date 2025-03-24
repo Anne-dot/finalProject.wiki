@@ -2,7 +2,7 @@ Oled jõudnud minu lõputööd ja selle valmimise protsessi kirjeldavale lehele.
 
 # Tere tulemast!
 
-##19-22. märts 2025
+## 19-22. märts 2025
 
 ### Ma lihtsalt tahtsin faile jagada
 Ma olen päris frustreeritud, sest olen juba kaks päeva pusinud, et saada arenduskeskkond toimima virtuaalse Windowsi ja oma Ubuntu vahel. Tundub nii lihtne asi – lihtsalt jaga kaust, eks? Aga tegelikkus on olnud paras närvikõdi.
