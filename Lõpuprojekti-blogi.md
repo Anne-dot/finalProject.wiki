@@ -2,6 +2,21 @@ Oled jõudnud minu lõputööd ja selle valmimise protsessi kirjeldavale lehele.
 
 # Tere tulemast!
 
+## 07. mai 2025
+
+Täna räägiti koolis lõputöö vormistamisest. Iseenesest on mul materjali mitme töö jaoks, kuid motivatsiooni töö kirjaliku osa vormistamiseks on vähevõitu. Ma tahaksin hoopis rohkem oma projekti edasi arendada. 
+
+Täna käisin CNC pingi juures testimas. Pythoni ja selle teekide offline arvutisse saamiseks oli mul tehtud juhend, failid olid mälupulgal ja justkui oleks pidanud olema lihtsa ja kiire seadistamisega. Paraku läks jälle kaks tundi. Sain erinevaid access denied veateateid. Deinstallisin Pythoni ja installisin selle uuesti. Seejärel sain veateateid vajalike sõltuvustega (dependencies). Iga selline teade tähendas seda, et ma võtsin oma mälupulga, panin selle internetiga arvutisse, tõmbasin alla, tõstsin mälupulgale, jooksutasin uuesti sama pip käsku, kopeerisin veateate mälupulgale, viisin mälupulga teise arvutisse, tõmbasin alla vajaliku sõltuvuse ja nii mitu korda järjest. 
+
+Lõpuks sain Pythoni üles seatud. Selle kõige juures ei jäänud lõpuks aega pythoni testimisele. Testisin VBScripti makrosid ja tegin ühe avastuse oma g-koodi normaliseerija kohta. Vectricus genereeritud g-kood annab H-lause, mille puhul masin kasutab sisseehitatud tööriistatabelit ja sinna märgitud tööriista kõrgust. Panen kirja sellega seoses tekkinud mõtted:
+1. Kas eemaldada H-käsk koodist normaliseerimise käigus?
+2. Kuidas märkida g-koodi tööriista turvaline kõrgus?
+3. Mis teha olukordades, kus masinas ei kasutata default tabelit, kuid keegi laeb koodi, kus on H-lause sees (st pole läbinud normaliseerijat)
+4. Mis on sobilik mvp selle lahendamiseks, sest ilma lahenduseta puudub turvalisus ja ühetaolisus protsessides?
+5. Miks ma seda küll ette ei näinud? (Enesekriitika on normaalne, kuid mitte edasiviiv hetkel)
+
+Ma tean, et ma leian sellele lahenduse. See lihtsalt juhtub pärast lõputöö valmimist. Minu peas sujus kõik palju paremini ja mul on raske loobuda sellest ideaalkujutlusest ja leppida sellega, mis päriselt on. Nõnda paraku panen ma endale väga suure surve peale, ärritun, sahmin ning tunnen ennast üleüldiselt kehvasti. Ma soovin, et ma suudaksin praegu uskuda, et on nagu on ja see on piisavalt hea. Ma olen andnud endast parima. Ma teen seda esimest korda ning on täiesti loogiline ja loomulik, et asjad võtavad kauem aega, et ma teen otsuseid, mida kogenumad arendajad enam ei teeks. Ma arenen omas tempos ning ma ei saa seda kiirendada ega ennast teistega võrrelda. 
+
 ## 24. märts 2025
 
 ### Ma vist ei jõuagi lõputööni
