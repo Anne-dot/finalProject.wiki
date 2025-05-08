@@ -8,6 +8,10 @@ Täna on meil koolipäev. Õpetajad on vastutulelikud ja lasevad osades tundides
 
 Proovin nüüd keskenduda oma lõputöö puuduvate osade kirja panemisele. Perfektsionistlik osa minust tahaks ühe osa enne täiuslikult ära viimistleda, kui järgmise juurde asub. Realistlik osa minust saab aru, et Pareto 20/80 printsiip on see, mis mind kõige rohkem edasi viib.
 
+Ei leidnud motivatsiooni lõputöö kirjaliku osa vormistamiseks. Hakksin ehitama tööriista andmete kahe eri süsteemi ühepoolset sünkroniseerimist, et muuta võimalikuks tööriista andmete haldamist uuest failist, kuid mitte kaotada seejuures ära Vectricu G-koodi H ja D referentse, kui native tabel tühjaks jätta. 
+
+VBScripti piirangud ja #expand direktiivi kasutamine tähendavad, et testi toimima saamiseks juba testi korduvalt ümber teha. Macrod hakkasin Mach3 UI-d katki tegema. 
+
 ## 07. mai 2025
 
 Täna räägiti koolis lõputöö vormistamisest. Iseenesest on mul materjali mitme töö jaoks, kuid motivatsiooni töö kirjaliku osa vormistamiseks on vähevõitu. Ma tahaksin hoopis rohkem oma projekti edasi arendada. 
