@@ -2,7 +2,7 @@ Oled jõudnud minu lõputööd ja selle valmimise protsessi kirjeldavale lehele.
 
 # Tere tulemast!
 
-## 08. mail 2025
+## 08. mai 2025
 
 Täna on meil koolipäev. Õpetajad on vastutulelikud ja lasevad osades tundides pühenduda lõputööde vormistamisele ja minu puhul ka kirjutamisele. Täna hommikul oli jälle raske aktsepteerida reaalset olukorda, kus mul tõenäoliselt ei õnnestu koodiparandusi lõputöö esitamise ajaks teha ning pean esitama enda standarditele ja planeeritud "ideaalsele" olekule mitte vastava projekti ja tunnistama, et see ei vasta plaanile ning pole veel sellisel kujul kasutatav.
 
