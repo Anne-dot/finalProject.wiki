@@ -20,9 +20,9 @@ Mõlemad on selged eraldi moodulid, et oleks lihtsam testida ja vigu tuvastada.
 
 Lisasin debug flagid, et saaksin status tekste vähendada.
 
-Kokkuvõte sellest AI silmade läbi
+Järgneb kokkuvõte sellest AI silmade läbi
 
-###Mach3 Tool Management System Enhancement Overview
+Mach3 Tool Management System Enhancement Overview
 
   What We Did
 
