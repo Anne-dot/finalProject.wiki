@@ -12,6 +12,14 @@ Ei leidnud motivatsiooni lõputöö kirjaliku osa vormistamiseks. Hakksin ehitam
 
 VBScripti piirangud ja #expand direktiivi kasutamine tähendavad, et testi toimima saamiseks juba testi korduvalt ümber teha. Macrod hakkasin Mach3 UI-d katki tegema. 
 
+Leidsin lahenduse ja nüüd on tool-data.csv minu "single source of truth" tööriistade diameetri ja pikkuse jaoks. Sync... makro uuendab mach3 sisseehitatud tööriistade pikkuse ja diameerti andmed tööriista vahetuse ajal. 
+
+Asukoht: M6Start makro.
+Eeldus: Sellele eelneb LoadToolData.m1s
+Mõlemad on selged eraldi moodulid, et oleks lihtsam testida ja vigu tuvastada.
+
+Lisasin debug flagid, et saaksin status tekste vähendada.
+
 ## 07. mai 2025
 
 Täna räägiti koolis lõputöö vormistamisest. Iseenesest on mul materjali mitme töö jaoks, kuid motivatsiooni töö kirjaliku osa vormistamiseks on vähevõitu. Ma tahaksin hoopis rohkem oma projekti edasi arendada. 
