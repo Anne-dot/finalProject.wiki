@@ -2,6 +2,12 @@ Oled jõudnud minu lõputööd ja selle valmimise protsessi kirjeldavale lehele.
 
 # Tere tulemast!
 
+## 08. mail 2025
+
+Täna on meil koolipäev. Õpetajad on vastutulelikud ja lasevad osades tundides pühenduda lõputööde vormistamisele ja minu puhul ka kirjutamisele. Täna hommikul oli jälle raske aktsepteerida reaalset olukorda, kus mul tõenäoliselt ei õnnestu koodiparandusi lõputöö esitamise ajaks teha ning pean esitama enda standarditele ja planeeritud "ideaalsele" olekule mitte vastava projekti ja tunnistama, et see ei vasta plaanile ning pole veel sellisel kujul kasutatav.
+
+Proovin nüüd keskenduda oma lõputöö puuduvate osade kirja panemisele. Perfektsionistlik osa minust tahaks ühe osa enne täiuslikult ära viimistleda, kui järgmise juurde asub. Realistlik osa minust saab aru, et Pareto 20/80 printsiip on see, mis mind kõige rohkem edasi viib.
+
 ## 07. mai 2025
 
 Täna räägiti koolis lõputöö vormistamisest. Iseenesest on mul materjali mitme töö jaoks, kuid motivatsiooni töö kirjaliku osa vormistamiseks on vähevõitu. Ma tahaksin hoopis rohkem oma projekti edasi arendada. 
@@ -15,7 +21,9 @@ Lõpuks sain Pythoni üles seatud. Selle kõige juures ei jäänud lõpuks aega 
 4. Mis on sobilik mvp selle lahendamiseks, sest ilma lahenduseta puudub turvalisus ja ühetaolisus protsessides?
 5. Miks ma seda küll ette ei näinud? (Enesekriitika on normaalne, kuid mitte edasiviiv hetkel)
 
-Ma tean, et ma leian sellele lahenduse. See lihtsalt juhtub pärast lõputöö valmimist. Minu peas sujus kõik palju paremini ja mul on raske loobuda sellest ideaalkujutlusest ja leppida sellega, mis päriselt on. Nõnda paraku panen ma endale väga suure surve peale, ärritun, sahmin ning tunnen ennast üleüldiselt kehvasti. Ma soovin, et ma suudaksin praegu uskuda, et on nagu on ja see on piisavalt hea. Ma olen andnud endast parima. Ma teen seda esimest korda ning on täiesti loogiline ja loomulik, et asjad võtavad kauem aega, et ma teen otsuseid, mida kogenumad arendajad enam ei teeks. Ma arenen omas tempos ning ma ei saa seda kiirendada ega ennast teistega võrrelda. 
+Ma tean, et ma leian sellele lahenduse. See lihtsalt juhtub pärast lõputöö valmimist. Minu peas sujus kõik palju paremini ja mul on raske loobuda sellest ideaalkujutlusest ja leppida sellega, mis päriselt on. Nõnda paraku panen ma endale väga suure surve peale, ärritun, sahmin ning tunnen ennast üleüldiselt kehvasti. Ma soovin, et ma suudaksin praegu uskuda, et on nagu on ja see on piisavalt hea. Ma olen andnud endast parima. Ma teen seda esimest korda ning on täiesti loogiline ja loomulik, et asjad võtavad kauem aega, et ma teen otsuseid, mida kogenumad arendajad enam ei teeks. Ma arenen omas tempos ning ma ei saa seda kiirendada ega ennast teistega võrrelda.
+
+Praktilise sammuna tegin selle kohta jira pileti, kus panin oma avastuse ja mõtted analüüsi vajalikkusest kirja.
 
 ## 24. märts 2025
 
