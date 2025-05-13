@@ -2,6 +2,18 @@ Oled jõudnud minu lõputööd ja selle valmimise protsessi kirjeldavale lehele.
 
 # Tere tulemast!
 
+## 13. mai 2025
+
+Ka täna ei tunne ma endas soovi lõputöö kirjalikku osa edasi vormistada. Koodi pool on palju paeluvam.
+
+Täna tegelen ProcessEngine'iga ning seal on tooriku ja töötluste pööramise ja offsettimise moodulid. Püüan hoida lihtsat selget "lollikindlat" loogikat. AI muudab selle vahepeal päris keeruliseks, kuid ma tunnen, et õpin tema abil oma nõrkuseid iga päev paremini kompenseerima ning sellest kasu saama. Teen tema koodile ragemat sorti code review'sid ja laen iga töötava jupi githubi enne uue asja arendamist.
+
+WorkpieceRotator moodul sai valmis, kaks moodulit veel jäänud. Seejärel olen valmis G-koodi genereerimise moodulite juurde asuma. Täna soovin ma jälle, et mu ööpäevas oleks 27 tundi. Või 29.
+
+## 12. mai 2025
+
+Tegin korda DXF package-i. Lihtsustasin koodi loogikat veelgi ja jäin oma MVP lähenemisele kindlaks, kuigi kogu aeg oli soov teha rohkem ja mõelda kõik võimalikud vajadused läbi.
+
 ## 08. mai 2025
 
 Täna on meil koolipäev. Õpetajad on vastutulelikud ja lasevad osades tundides pühenduda lõputööde vormistamisele ja minu puhul ka kirjutamisele. Täna hommikul oli jälle raske aktsepteerida reaalset olukorda, kus mul tõenäoliselt ei õnnestu koodiparandusi lõputöö esitamise ajaks teha ning pean esitama enda standarditele ja planeeritud "ideaalsele" olekule mitte vastava projekti ja tunnistama, et see ei vasta plaanile ning pole veel sellisel kujul kasutatav.
