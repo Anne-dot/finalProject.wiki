@@ -2,6 +2,10 @@ Oled jõudnud minu lõputööd ja selle valmimise protsessi kirjeldavale lehele.
 
 # Tere tulemast!
 
+## 14. mai 2025
+
+Tegelesin täna mitu tundi lõputöö kirjaliku osa vormistamisega. Ma saan aru, et see on vajalik, kuid ma tahaksin hoopis ikkagi praktilist osa edasi teha. Avastasin bugi, mille dokumenteerisin. Tegin ProcessingEngine paketti valmis. Testisin üksikuid mooduleid ja kogu paketi töötlusjada. Homme pole mul enam muud valikut, kui lõputöö valmis teha. 
+
 ## 13. mai 2025
 
 Ka täna ei tunne ma endas soovi lõputöö kirjalikku osa edasi vormistada. Koodi pool on palju paeluvam.
