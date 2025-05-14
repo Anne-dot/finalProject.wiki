@@ -4,7 +4,15 @@ Oled jõudnud minu lõputööd ja selle valmimise protsessi kirjeldavale lehele.
 
 ## 14. mai 2025
 
-Tegelesin täna mitu tundi lõputöö kirjaliku osa vormistamisega. Ma saan aru, et see on vajalik, kuid ma tahaksin hoopis ikkagi praktilist osa edasi teha. Avastasin bugi, mille dokumenteerisin. Tegin ProcessingEngine paketti valmis. Testisin üksikuid mooduleid ja kogu paketi töötlusjada. Homme pole mul enam muud valikut, kui lõputöö valmis teha. 
+Tegelesin täna mitu tundi lõputöö kirjaliku osa vormistamisega. Ma saan aru, et see on vajalik, kuid ma tahaksin hoopis ikkagi praktilist osa edasi teha. 
+
+* Avastasin bugi, mille dokumenteerisin. 
+* Tegin ProcessingEngine paketti valmis. 
+* Testisin üksikuid mooduleid ja kogu paketi töötlusjada. 
+* Tegin G-koodi paketti ümber. Jagasin selle kaheks osaks: üks vastutab Vectricust tuleva koodi normaliseerimise ja turvamakrodega täiendamie eest, teine genereerib DXF failist horistontaalse puurimise G-koodi faili. 
+* G-koodi generaator määrab puurimiste grupile tööriista. Tegin masina seadistuse mooduli, kus on defineeritud selle masina jaoks vajalikud väärtused, mida generaator lõpuks kasutama hakkab. Esialgne header ja footer on paigas. Teatud kõrguste määramine hakkab koodis M-lausete m151 ja m152 kaudu toimuma.
+
+Homme pole mul enam muud valikut, kui lõputöö valmis teha. 
 
 ## 13. mai 2025
 
