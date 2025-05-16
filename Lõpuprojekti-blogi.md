@@ -2,6 +2,16 @@ Oled jõudnud minu lõputööd ja selle valmimise protsessi kirjeldavale lehele.
 
 # Tere tulemast!
 
+## 15. mai 2025
+
+Tänane päev kulus täielikult lõputöö kirjaliku osa valmis kirjutamisele, viidete ja vormistuse üle kontrollimisele ja täiendamisele. Punktid, komad, sõnastus, jne said kõik korduvalt üle käidud. Üks asi, mida ma ei suutnud teha, oli lõputöö mahupiirangust kinni pidamine. Ma ei üritanud seda ka väga teha, kui ma aus olen, sest see mu töö on nii mitme komponendine, et kokku tõmbamine oleks selle minu meelest liiga üldiseks ja mittemidagiütlevaks muutnud.
+
+Kell 21-paiku ehk lausa 3 tundi enne südaööd saatsin ma töö ja lingi oma githubi repole ja sellele blogile ära. Kuigi ma tahaksin, et see oleks täiuslikum, siis ma tean ka seda, et see on piisavalt hea, ning et tehtud on parem kui täiuslik.
+
+Täna mõlgutan ma veel mõtteid selle kohta, kuidas ma enne kaitsmist koodi edasi kirjutan ja projekti MVP valmis saan. Ma ei tea veel, kui palju mul hajusrakenduste kodutööde ning praktikapäeviku ning aruande kirjutamise kõrvalt päriselt aega jääb. Ja praktika kõrvalt. Õnneks on praktika samas ettevõttes ning vähemalt selle raames saan ma oma projekti edasi teha.
+
+Vahekokkuvõttena tahan ma endale kiitust jagada selle eest, et ma nii suure projekti nõnda kaugele olen arendada jõudnud. Ma tegin sellise mahu ja keerukusega it-projekti esmakordselt ning vähese juhendamisega. Ühelt poolt on mul endal raskusi abi küsimisega ning teisalt on nii spetsiifilise asja jaoks juhendaja leidmine Saaremaalt keeruline. Leidsin kaks inimest, kes mind masina ohutuse ja võimaluste poolt juhendasid. Mulle meeldib suhelda endast targemate inimestega ja nendelt õppida. Kavatsen seda endale teinekord meelde tuletada, kui keerulise projekti valin ja selle kallal end üksi pusimas avastan.
+
 ## 14. mai 2025
 
 Tegelesin täna mitu tundi lõputöö kirjaliku osa vormistamisega. Ma saan aru, et see on vajalik, kuid ma tahaksin hoopis ikkagi praktilist osa edasi teha. 
